@@ -1,13 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">Animotion — design in motion</title><desc id="d">Expressive type and an exploded series of hover-menu states, inspired by the application's green morph icons and GSAP navigation.</desc>
-<rect width="1200" height="320" rx="10" fill="#101211"/>
-<path d="M0 91L361 0H476L0 142ZM1200 212L798 320H688L1200 159Z" fill="#143b26"/>
-<g stroke="#20603d" fill="none" stroke-width="1.5"><path d="M30 32H1170M30 288H1170M80 12V310M1120 12V310"/><path d="M120 269C215 52 354 306 439 116S761 24 845 175 1050 227 1125 53" stroke-dasharray="4 8"/></g>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="700"><text x="60" y="28" font-size="17" letter-spacing="3" fill="#8bc99d">MOTION STUDY / 01</text><text x="1140" y="28" text-anchor="end" font-size="17" fill="#8bc99d">REACT + GSAP</text></g>
-<g transform="translate(104 78) rotate(-8)"><rect x="0" y="0" width="177" height="48" rx="24" fill="none" stroke="#68e18b" stroke-width="2"/><text x="88" y="31" font-family="Arial,sans-serif" font-size="22" fill="#9ae4ad" text-anchor="middle">hover</text><path d="M96 42L110 76 118 62 134 60Z" fill="#ecfff0" stroke="#101211" stroke-width="2"/></g>
-<g transform="translate(945 51) rotate(8)"><rect width="175" height="48" rx="24" fill="#0ba34e"/><text x="87" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="white" font-weight="700">hover</text><rect y="56" width="175" height="95" rx="15" fill="#1f3828" stroke="#4dc77d" stroke-width="2"/><path d="M18 80h113M18 107h85M18 132h125" stroke="#9ce3ae" stroke-width="7" stroke-linecap="round"/></g>
-<g transform="translate(600 140)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900"><text x="7" y="5" font-size="105" letter-spacing="-6" fill="none" stroke="#0ba34e" stroke-width="2" opacity=".8">ANIMOTION</text><text y="6" font-size="105" letter-spacing="-6" fill="#f8fff9">ANIMOTION</text><circle cx="-388" cy="30" r="25" fill="#0ba34e"/><path d="M-400 38l24-20-7 27-6-11z" fill="#f7fff8"/></g>
-<path d="M50 223H1150" stroke="#39bd67" stroke-width="2"/><g fill="#0ba34e"><circle cx="149" cy="223" r="7"/><circle cx="337" cy="223" r="7"/><circle cx="591" cy="223" r="7"/><circle cx="835" cy="223" r="7"/><circle cx="1052" cy="223" r="7"/></g>
-<text x="600" y="202" text-anchor="middle" font-size="32" font-weight="700" font-family="Arial,sans-serif" fill="#ceecd5">Design in motion</text>
-<g font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#7abd8b" text-anchor="middle"><text x="149" y="258">INTERACT</text><text x="337" y="258">REVEAL</text><text x="591" y="258">EASE</text><text x="835" y="258">MORPH</text><text x="1052" y="258">LOOP</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Animotion</title><desc id="desc">A luminous green ribbon twists through deep black space, evoking smooth hover motion and expressive product-design animation.</desc>
+<defs>
+ <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050d09"/><stop offset=".55" stop-color="#101913"/><stop offset="1" stop-color="#04140a"/></linearGradient>
+ <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#064a2b"/><stop offset=".25" stop-color="#1be079"/><stop offset=".48" stop-color="#b5ffce"/><stop offset=".65" stop-color="#0b9c50"/><stop offset="1" stop-color="#013b22"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#06b957" stop-opacity=".1"/><stop offset=".38" stop-color="#a4ffd0"/><stop offset="1" stop-color="#0ba34e"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#0ba34e" stop-opacity=".35"/><stop offset="1" stop-color="#0ba34e" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs><g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#night)"/><ellipse cx="173" cy="207" rx="338" ry="228" fill="url(#light)"/><ellipse cx="1032" cy="90" rx="310" ry="205" fill="url(#light)"/>
+<g fill="none" stroke-linecap="round"><path d="M-113 266C5-35 176 8 243 119S227 360 404 335" stroke="#1fbc68" stroke-width="2" opacity=".33"/><path d="M-110 285C37-67 216-8 262 126S238 364 456 332" stroke="#96ffc0" stroke-width="1" opacity=".25"/><path d="M768-49C954-16 997 81 935 153S868 273 1061 277 1239 219 1308 92" stroke="#2bc66f" stroke-width="2" opacity=".48"/></g>
+<!-- A continuous ribbon folds over its own trailing face. -->
+<path d="M-92 260C-15 60 50 15 144 51C221 80 191 172 254 231C291 267 330 277 389 274L375 315C253 314 209 275 194 200C180 129 157 94 110 101C39 111 25 213-33 315Z" fill="url(#ribbon)"/>
+<path d="M-90 260C-15 60 50 15 144 51C221 80 191 172 254 231C291 267 330 277 389 274" stroke="#b1ffd0" stroke-width="2.5" fill="none" opacity=".8"/>
+<path d="M-37 314C23 225 39 111 110 101 157 94 180 129 194 200 209 275 253 314 375 315" stroke="#065a31" stroke-width="3" fill="none"/>
+<path d="M809-34C985 15 1069 45 1022 103C973 164 952 200 1057 214C1156 228 1202 115 1252 30L1300 49C1236 157 1208 258 1070 267C907 278 883 170 957 105C1024 47 896 32 780 0Z" fill="url(#ribbon)"/>
+<path d="M809-34C985 15 1069 45 1022 103C973 164 952 200 1057 214C1156 228 1202 115 1252 30" stroke="#c3ffda" stroke-width="2.5" fill="none" opacity=".75"/>
+<g fill="#94ffc0"><circle cx="260" cy="66" r="3"/><circle cx="306" cy="226" r="2.5"/><circle cx="870" cy="56" r="2"/><circle cx="1077" cy="171" r="4"/><circle cx="1145" cy="286" r="2.8"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><text x="600" y="159" fill="#f5fff8" font-size="105" font-weight="900" letter-spacing="-5">Animotion</text><text x="600" y="206" fill="#b5e4c7" font-size="30" letter-spacing=".8">Design in motion.</text></g>
+</g></svg>
